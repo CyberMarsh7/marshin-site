@@ -79,7 +79,7 @@ The reason to care: the ring's score is only as good as its calibration. We don'
 | Ep3 | Qualcomm — Wi-Fi contact-tracing map | 🔴 Drawer | No news |
 | Ep3 | Sony — controller-habit account matching | 🟢 Ships quietly | No news |
 | Ep4 | NVIDIA — mood-reading games | 🟡 Split: behavior-only ships, face-and-pulse slow | No news |
-| Ep4 | Samsung — Intelligent Eyewear | 🟢 Already shipping |
+| Ep4 | Samsung — Intelligent Eyewear | 🟢 Already shipping | On sale Dec 10 (US, S. Korea); some preorder estimates Dec 14+; from ~$395; display versions 2027 reported |
 | Ep4 | Lumu — autonomous security response | 🟢 Already shipping | No news |
 | Ep4 | XTEND — drone control, weak signal | 🟢 Ships | No news |
 | Ep4 | Arrive AI — shared robot mailbox | 🟡 Slow | No news |
